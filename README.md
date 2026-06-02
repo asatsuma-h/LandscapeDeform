@@ -6,13 +6,9 @@ Render Target / Runtime Virtual Texture / Virtual Heightfield Mesh を組み合�
 ## Demo
 
 | Landscape deformation demo |
-| --- |
-| GIF追加予定 |
 
-<!--
-GIF生成後に下記へ差し替え予定:
-![Landscape deformation demo](docs/demo.gif)
--->
+<img width="356" height="200" alt="deform_demo" src="https://github.com/user-attachments/assets/a66d120c-5097-4a8b-9610-ceff47f11ce5" />
+
 
 ## 概要
 
